@@ -1,1 +1,0 @@
-print("Hola, mi proyecto de accidentes de motocicleta")
