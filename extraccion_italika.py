@@ -1,16 +1,4 @@
-"""
-Extracción de motos Italika (nombre, precio y características).
 
-Los datos vienen dentro del HTML de la ficha de cada moto, en dos lugares:
-  1) Un bloque JSON-LD (<script type="application/ld+json">) con nombre,
-     código, marca, precio y moneda.
-  2) Un JSON dentro de un atributo HTML con más datos (precio de lista,
-     semanas de crédito, suspensión, frenos, etc.).
-
-Uso:
-    pip install requests beautifulsoup4 pandas
-    python extraccion_italika.py
-"""
 import json
 import time
 
