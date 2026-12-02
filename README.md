@@ -26,3 +26,4 @@ prácticas de manejo seguro.
 - Aldo Habib Magaña Garcia
 - Jose Gonzalo Salazar Lopez
 - Andrea Rosas Haro
+- Jesus Reyes Rodriguez
